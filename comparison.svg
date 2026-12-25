@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="470" viewBox="0 0 940 470" role="img" aria-labelledby="title">
+<rect width="940" height="470" rx="14" fill="#f5f8fa"/>
+<title id="title">Annual median temperature anomalies by coverage rule</title>
+<text x="34.0" y="46.0" font-family="Arial,sans-serif" font-size="29" fill="#162f46" font-weight="700" text-anchor="start">The trend holds under both coverage rules</text>
+<text x="34.0" y="80.0" font-family="Arial,sans-serif" font-size="19" fill="#486175" font-weight="400" text-anchor="start">Annual median temperature anomaly in °C relative to 1951–1980</text>
+<circle cx="44.0" cy="116.0" r="8" fill="#006e69" stroke="#fff" stroke-width="2"/>
+<text x="61.0" y="122.0" font-family="Arial,sans-serif" font-size="18" fill="#006e69" font-weight="700" text-anchor="start">Fixed panel · 158 places</text>
+<circle cx="410.0" cy="116.0" r="8" fill="#b04c19" stroke="#fff" stroke-width="2"/>
+<text x="427.0" y="122.0" font-family="Arial,sans-serif" font-size="18" fill="#b04c19" font-weight="700" text-anchor="start">All available · 185 to 217 places</text>
+<text x="74.0" y="412.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="end">-0.5</text>
+<line x1="96.0" x2="888.0" y1="406.0" y2="406.0" stroke="#cedae2" stroke-width="1"/>
+<text x="74.0" y="350.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="end">0.0</text>
+<line x1="96.0" x2="888.0" y1="344.0" y2="344.0" stroke="#90a7b8" stroke-width="1"/>
+<text x="74.0" y="288.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="end">0.5</text>
+<line x1="96.0" x2="888.0" y1="282.0" y2="282.0" stroke="#cedae2" stroke-width="1"/>
+<text x="74.0" y="226.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="end">1.0</text>
+<line x1="96.0" x2="888.0" y1="220.0" y2="220.0" stroke="#cedae2" stroke-width="1"/>
+<text x="74.0" y="164.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="end">1.5</text>
+<line x1="96.0" x2="888.0" y1="158.0" y2="158.0" stroke="#cedae2" stroke-width="1"/>
+<text x="96.0" y="440.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">1961</text>
+<text x="212.6" y="440.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">1970</text>
+<text x="342.0" y="440.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">1980</text>
+<text x="471.5" y="440.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">1990</text>
+<text x="601.0" y="440.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">2000</text>
+<text x="730.5" y="440.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">2010</text>
+<text x="885.9" y="440.0" font-family="Arial,sans-serif" font-size="17" fill="#486175" font-weight="400" text-anchor="middle">2022</text>
+<polyline fill="none" stroke="#b04c19" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 3" points="96.0,336.0 109.0,350.9 121.9,344.4 134.8,350.9 147.8,372.6 160.8,331.8 173.7,362.1 186.6,367.2 199.6,318.7 212.6,328.0 225.5,368.2 238.4,349.6 251.4,312.1 264.4,367.2 277.3,359.8 290.2,377.6 303.2,321.4 316.1,331.5 329.1,311.0 342.0,307.7 355.0,321.1 367.9,321.6 380.9,287.8 393.8,336.3 406.8,331.0 419.8,323.1 432.7,283.1 445.6,284.1 458.6,326.6 471.5,288.7 484.5,295.2 497.4,307.0 510.4,309.2 523.3,283.6 536.3,265.6 549.2,305.4 562.2,276.2 575.1,219.4 588.1,264.6 601.0,277.4 614.0,253.7 626.9,239.8 639.9,239.3 652.9,253.6 665.8,239.9 678.8,240.5 691.7,229.8 704.6,258.3 717.6,233.5 730.5,206.9 743.5,249.4 756.4,243.8 769.4,232.8 782.3,221.7 795.3,193.3 808.2,164.7 821.2,185.0 834.1,204.5 847.1,168.9 860.0,160.9 873.0,179.5 885.9,180.9"/>
+<polyline fill="none" stroke="#006e69" stroke-width="3" stroke-linejoin="round" points="96.0,335.0 109.0,352.7 121.9,348.2 134.8,350.6 147.8,371.3 160.8,329.6 173.7,360.3 186.6,365.7 199.6,320.1 212.6,328.1 225.5,367.9 238.4,348.8 251.4,311.9 264.4,368.7 277.3,359.8 290.2,380.6 303.2,319.8 316.1,333.6 329.1,310.0 342.0,309.2 355.0,322.5 367.9,321.6 380.9,287.1 393.8,338.3 406.8,329.9 419.8,321.9 432.7,282.5 445.6,282.3 458.6,325.3 471.5,284.0 484.5,295.7 497.4,305.8 510.4,306.9 523.3,282.3 536.3,271.6 549.2,302.3 562.2,274.9 575.1,217.5 588.1,262.7 601.0,279.3 614.0,258.4 626.9,241.5 639.9,234.5 652.9,257.0 665.8,239.7 678.8,239.8 691.7,235.1 704.6,261.0 717.6,233.9 730.5,206.2 743.5,248.8 756.4,245.3 769.4,236.9 782.3,225.3 795.3,195.7 808.2,169.0 821.2,189.3 834.1,207.4 847.1,172.9 860.0,167.3 873.0,179.6 885.9,186.0"/>
+</svg>

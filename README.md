@@ -4,6 +4,8 @@ When countries and territories enter or leave a dataset, the annual median can m
 
 **The two estimates differ by 0.005°C per decade.** Across 1961–2022 the median anomaly rose by an estimated 0.244°C per decade for the 158 places with complete observations, versus 0.249°C using every place observed each year.
 
+![Annual median temperature anomalies from 1961 to 2022 under fixed and varying coverage. The lines track each other closely.](comparison.svg)
+
 | Coverage rule | Places per year | Trend per decade | Change between ten-year averages |
 |---|---:|---:|---:|
 | Same places every year | 158 | +0.244°C | +1.236°C |

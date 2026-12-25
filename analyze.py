@@ -79,5 +79,7 @@ if __name__ == "__main__":
         data = json.loads((ROOT / "summary.json").read_text())
     results = report(data)
     save("results.json", results)
+    from chart import figure
+    (ROOT / "comparison.svg").write_text(figure(data["annual"]), encoding="utf8", newline="\n")
     counts = [row["available_n"] for row in data["annual"]]
     print(data["total"], data["complete"], min(counts), max(counts), results)
