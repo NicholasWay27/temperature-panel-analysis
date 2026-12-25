@@ -1,0 +1,14 @@
+{
+  "fixed": {
+    "slope_per_decade": 0.2441,
+    "change_5yr_windows": 1.3624,
+    "change_10yr_windows": 1.2358,
+    "change_15yr_windows": 1.126
+  },
+  "available": {
+    "slope_per_decade": 0.2492,
+    "change_5yr_windows": 1.3874,
+    "change_10yr_windows": 1.2666,
+    "change_15yr_windows": 1.1482
+  }
+}

@@ -1,0 +1,378 @@
+{
+  "total": 225,
+  "complete": 158,
+  "annual": [
+    {
+      "year": 1961,
+      "available_n": 188,
+      "available": 0.0645,
+      "fixed": 0.0725
+    },
+    {
+      "year": 1962,
+      "available_n": 189,
+      "available": -0.056,
+      "fixed": -0.07
+    },
+    {
+      "year": 1963,
+      "available_n": 188,
+      "available": -0.003,
+      "fixed": -0.034
+    },
+    {
+      "year": 1964,
+      "available_n": 188,
+      "available": -0.056,
+      "fixed": -0.0535
+    },
+    {
+      "year": 1965,
+      "available_n": 188,
+      "available": -0.2305,
+      "fixed": -0.2205
+    },
+    {
+      "year": 1966,
+      "available_n": 192,
+      "available": 0.098,
+      "fixed": 0.116
+    },
+    {
+      "year": 1967,
+      "available_n": 191,
+      "available": -0.146,
+      "fixed": -0.1315
+    },
+    {
+      "year": 1968,
+      "available_n": 191,
+      "available": -0.187,
+      "fixed": -0.175
+    },
+    {
+      "year": 1969,
+      "available_n": 190,
+      "available": 0.204,
+      "fixed": 0.1925
+    },
+    {
+      "year": 1970,
+      "available_n": 189,
+      "available": 0.129,
+      "fixed": 0.1285
+    },
+    {
+      "year": 1971,
+      "available_n": 191,
+      "available": -0.195,
+      "fixed": -0.193
+    },
+    {
+      "year": 1972,
+      "available_n": 192,
+      "available": -0.045,
+      "fixed": -0.039
+    },
+    {
+      "year": 1973,
+      "available_n": 193,
+      "available": 0.257,
+      "fixed": 0.2585
+    },
+    {
+      "year": 1974,
+      "available_n": 192,
+      "available": -0.187,
+      "fixed": -0.199
+    },
+    {
+      "year": 1975,
+      "available_n": 188,
+      "available": -0.1275,
+      "fixed": -0.1275
+    },
+    {
+      "year": 1976,
+      "available_n": 189,
+      "available": -0.271,
+      "fixed": -0.2955
+    },
+    {
+      "year": 1977,
+      "available_n": 185,
+      "available": 0.182,
+      "fixed": 0.1955
+    },
+    {
+      "year": 1978,
+      "available_n": 189,
+      "available": 0.101,
+      "fixed": 0.084
+    },
+    {
+      "year": 1979,
+      "available_n": 189,
+      "available": 0.266,
+      "fixed": 0.2745
+    },
+    {
+      "year": 1980,
+      "available_n": 191,
+      "available": 0.293,
+      "fixed": 0.281
+    },
+    {
+      "year": 1981,
+      "available_n": 191,
+      "available": 0.185,
+      "fixed": 0.1735
+    },
+    {
+      "year": 1982,
+      "available_n": 192,
+      "available": 0.181,
+      "fixed": 0.181
+    },
+    {
+      "year": 1983,
+      "available_n": 190,
+      "available": 0.4535,
+      "fixed": 0.4585
+    },
+    {
+      "year": 1984,
+      "available_n": 188,
+      "available": 0.062,
+      "fixed": 0.046
+    },
+    {
+      "year": 1985,
+      "available_n": 188,
+      "available": 0.105,
+      "fixed": 0.114
+    },
+    {
+      "year": 1986,
+      "available_n": 190,
+      "available": 0.1685,
+      "fixed": 0.1785
+    },
+    {
+      "year": 1987,
+      "available_n": 190,
+      "available": 0.491,
+      "fixed": 0.496
+    },
+    {
+      "year": 1988,
+      "available_n": 190,
+      "available": 0.483,
+      "fixed": 0.4975
+    },
+    {
+      "year": 1989,
+      "available_n": 190,
+      "available": 0.14,
+      "fixed": 0.1505
+    },
+    {
+      "year": 1990,
+      "available_n": 189,
+      "available": 0.446,
+      "fixed": 0.4835
+    },
+    {
+      "year": 1991,
+      "available_n": 188,
+      "available": 0.3935,
+      "fixed": 0.3895
+    },
+    {
+      "year": 1992,
+      "available_n": 208,
+      "available": 0.2985,
+      "fixed": 0.308
+    },
+    {
+      "year": 1993,
+      "available_n": 209,
+      "available": 0.281,
+      "fixed": 0.2995
+    },
+    {
+      "year": 1994,
+      "available_n": 208,
+      "available": 0.4875,
+      "fixed": 0.4975
+    },
+    {
+      "year": 1995,
+      "available_n": 210,
+      "available": 0.632,
+      "fixed": 0.5835
+    },
+    {
+      "year": 1996,
+      "available_n": 210,
+      "available": 0.311,
+      "fixed": 0.3365
+    },
+    {
+      "year": 1997,
+      "available_n": 207,
+      "available": 0.547,
+      "fixed": 0.5575
+    },
+    {
+      "year": 1998,
+      "available_n": 210,
+      "available": 1.005,
+      "fixed": 1.0205
+    },
+    {
+      "year": 1999,
+      "available_n": 209,
+      "available": 0.64,
+      "fixed": 0.656
+    },
+    {
+      "year": 2000,
+      "available_n": 209,
+      "available": 0.537,
+      "fixed": 0.522
+    },
+    {
+      "year": 2001,
+      "available_n": 208,
+      "available": 0.7285,
+      "fixed": 0.69
+    },
+    {
+      "year": 2002,
+      "available_n": 212,
+      "available": 0.84,
+      "fixed": 0.827
+    },
+    {
+      "year": 2003,
+      "available_n": 214,
+      "available": 0.844,
+      "fixed": 0.883
+    },
+    {
+      "year": 2004,
+      "available_n": 213,
+      "available": 0.729,
+      "fixed": 0.702
+    },
+    {
+      "year": 2005,
+      "available_n": 212,
+      "available": 0.8395,
+      "fixed": 0.841
+    },
+    {
+      "year": 2006,
+      "available_n": 215,
+      "available": 0.835,
+      "fixed": 0.8405
+    },
+    {
+      "year": 2007,
+      "available_n": 217,
+      "available": 0.921,
+      "fixed": 0.8785
+    },
+    {
+      "year": 2008,
+      "available_n": 212,
+      "available": 0.6915,
+      "fixed": 0.669
+    },
+    {
+      "year": 2009,
+      "available_n": 212,
+      "available": 0.8915,
+      "fixed": 0.888
+    },
+    {
+      "year": 2010,
+      "available_n": 215,
+      "available": 1.106,
+      "fixed": 1.1115
+    },
+    {
+      "year": 2011,
+      "available_n": 217,
+      "available": 0.763,
+      "fixed": 0.768
+    },
+    {
+      "year": 2012,
+      "available_n": 215,
+      "available": 0.808,
+      "fixed": 0.796
+    },
+    {
+      "year": 2013,
+      "available_n": 216,
+      "available": 0.897,
+      "fixed": 0.8635
+    },
+    {
+      "year": 2014,
+      "available_n": 216,
+      "available": 0.9865,
+      "fixed": 0.9575
+    },
+    {
+      "year": 2015,
+      "available_n": 216,
+      "available": 1.215,
+      "fixed": 1.196
+    },
+    {
+      "year": 2016,
+      "available_n": 213,
+      "available": 1.446,
+      "fixed": 1.4115
+    },
+    {
+      "year": 2017,
+      "available_n": 214,
+      "available": 1.282,
+      "fixed": 1.2475
+    },
+    {
+      "year": 2018,
+      "available_n": 213,
+      "available": 1.125,
+      "fixed": 1.1015
+    },
+    {
+      "year": 2019,
+      "available_n": 213,
+      "available": 1.412,
+      "fixed": 1.38
+    },
+    {
+      "year": 2020,
+      "available_n": 212,
+      "available": 1.477,
+      "fixed": 1.425
+    },
+    {
+      "year": 2021,
+      "available_n": 213,
+      "available": 1.327,
+      "fixed": 1.326
+    },
+    {
+      "year": 2022,
+      "available_n": 213,
+      "available": 1.315,
+      "fixed": 1.274
+    }
+  ]
+}
